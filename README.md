@@ -127,6 +127,14 @@ Example output:
 Each row represents a processed article and contains all calculated NLP metrics.
 
 ---
+### 📄 Full Analytics Report
+
+You can view the generated report here:
+
+[Download PDF Report](analysis_report.pdf)
+---
+
+
 
 # 💻 Tech Stack
 
