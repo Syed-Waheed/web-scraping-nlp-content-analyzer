@@ -65,7 +65,11 @@ Automatically generates:
 - Executive-ready PDF report
 
 ---
+##### 📄 Full Analytics Report
 
+You can view the generated report here:
+
+[Download PDF Report](analysis_report.pdf)
 # 📊 Visual Analytics
 
 The system automatically generates charts that help analyze website content strategy.
@@ -126,12 +130,6 @@ Example output:
 
 Each row represents a processed article and contains all calculated NLP metrics.
 
----
-### 📄 Full Analytics Report
-
-You can view the generated report here:
-
-[Download PDF Report](analysis_report.pdf)
 ---
 
 
