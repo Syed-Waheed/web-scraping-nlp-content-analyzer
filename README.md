@@ -1,9 +1,9 @@
 
 # Automated Web Scraping & NLP Content Intelligence Pipeline
 
-
+~~~
 ⭐ If you find this project useful, consider giving it a star!
-
+~~~
 
 [![Open for Freelance](https://img.shields.io/badge/Open%20For-Freelance%20Work-success?style=for-the-badge&logo=upwork)](#freelance-services)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)]()
