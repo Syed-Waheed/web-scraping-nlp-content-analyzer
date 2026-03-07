@@ -65,7 +65,7 @@ Automatically generates:
 - Executive-ready PDF report
 
 ---
-##### 📄 Full Analytics Report
+### 📄 Full Analytics Report
 
 You can view the generated report here:
 
