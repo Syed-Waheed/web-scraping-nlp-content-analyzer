@@ -16,7 +16,7 @@ This end-to-end **data pipeline automatically scrapes web articles, performs NLP
 ---
 
 # 🏗️ Pipeline Architecture
-
+![Web Scraping NLP Pipeline](public/main.jpg)
 ```
 
 Input URLs
