@@ -1,0 +1,23 @@
+# Input files
+Input.xlsx
+Input.numbers
+
+# Output files
+Output Data Structure.xlsx
+Output Data Structure.numbers
+analysis_summary.txt
+analysis_report.pdf
+
+# Scraped data
+articles/
+
+# Dictionaries
+StopWords/
+MasterDictionary/
+
+# macOS system files
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
