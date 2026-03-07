@@ -240,17 +240,4 @@ Services include:
 
 ---
 
-# Why This Version Is Better
-
-It now:
-
-✅ renders all **images correctly**
-✅ shows **Excel output preview**
-✅ looks **professional for recruiters**
-✅ clearly explains **pipeline architecture**
-✅ looks like a **production analytics system**
-
----
-
-
 
