@@ -207,14 +207,29 @@ Services include:
 
 ---
 
-# 📫 Contact
 
-Open for freelance work and collaborations.
+## 👤 Author
 
-LinkedIn: *(add your link)*  
-Upwork: *(add your link)*  
+<div align="left">
+  <img src="https://github.com/Syed-Waheed.png" width="100" align="left" style="margin-right: 20px; border-radius: 50%;" alt="Syed Abdul Waheed" />
 
----
+  **Syed Abdul Waheed**  
+  *Data Science Enthusiast | Python Developer | Automation Explorer*
+
+  Passionate about bridging the gap between data and actionable insights through Deep Learning.
+
+  <br />
+
+  <a href="https://www.linkedin.com/in/syed-abdul-waheed/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Syed-Waheed">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</div>
+
+<br clear="left"/>
+
 ```
 
 ---
