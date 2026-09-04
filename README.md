@@ -1,5 +1,5 @@
 
-# Automated Web Scraping & NLP Content Intelligence Pipeline
+# Automated Content Intelligence Pipeline (NLP)
 
 ~~~
 ⭐ If you find this project useful, consider giving it a star!
