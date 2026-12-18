@@ -5,7 +5,7 @@
 ⭐ If you find this project useful, consider giving it a star!
 ~~~
 
-[![Open for Freelance](https://img.shields.io/badge/Open%20For-Freelance%20Work-success?style=for-the-badge&logo=upwork)](#freelance-services)
+
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)]()
 [![NLP](https://img.shields.io/badge/NLP-Natural%20Language%20Processing-FF9800?style=for-the-badge)]()
 
